@@ -1,7 +1,7 @@
-## Interface: 120000
+## Interface: 120000, 120107
 ## Title: KeyBox
 ## Author: Fellvarg-Tanaris
-## Version: 1.0
+## Version: 1.0.1
 ## Notes: Shows a customizable on-screen indicator while your chosen key is held.
 ## SavedVariables: KeyBoxAccountSettings
 ## SavedVariablesPerCharacter: KeyBoxCharacterSettings

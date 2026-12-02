@@ -115,7 +115,7 @@ in the in-game add-on list.
 
 ## Compatibility
 
-KeyBox is designed for the current World of Warcraft Retail client.
+KeyBox declares compatibility with Retail patch 12.1.7.
 
 ## Localization
 
